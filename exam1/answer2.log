@@ -1,0 +1,4 @@
+[ 1848.861579] mydriver: loading out-of-tree module taints kernel.
+[ 1848.869703] Hello world
+[ 1848.925674] Goodbye world
+-sh: readelf: not found
